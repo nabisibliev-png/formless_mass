@@ -1,0 +1,61 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "flesh": "examplemod:block/formless_mass_flesh",
+    "bone": "examplemod:block/formless_mass_bone",
+    "particle": "examplemod:block/formless_mass_flesh"
+  },
+  "elements": [
+    {
+      "name": "base_mound",
+      "from": [1, 0, 1],
+      "to": [15, 3, 15],
+      "faces": {
+        "north": { "uv": [1, 13, 15, 16], "texture": "#flesh" },
+        "east":  { "uv": [1, 13, 15, 16], "texture": "#flesh" },
+        "south": { "uv": [1, 13, 15, 16], "texture": "#flesh" },
+        "west":  { "uv": [1, 13, 15, 16], "texture": "#flesh" },
+        "up":    { "uv": [1, 1, 15, 15],  "texture": "#flesh" },
+        "down":  { "uv": [1, 1, 15, 15],  "texture": "#flesh", "cullface": "down" }
+      }
+    },
+    {
+      "name": "upper_lump",
+      "from": [3, 3, 4],
+      "to": [12, 5, 13],
+      "faces": {
+        "north": { "uv": [3, 11, 12, 13], "texture": "#flesh" },
+        "east":  { "uv": [4, 11, 13, 13], "texture": "#flesh" },
+        "south": { "uv": [3, 11, 12, 13], "texture": "#flesh" },
+        "west":  { "uv": [4, 11, 13, 13], "texture": "#flesh" },
+        "up":    { "uv": [3, 4, 12, 13],  "texture": "#flesh" }
+      }
+    },
+    {
+      "name": "protruding_rib_1",
+      "from": [5, 3, 6],
+      "to": [7, 7, 8],
+      "rotation": { "angle": 22.5, "axis": "z", "origin": [6, 3, 7] },
+      "faces": {
+        "north": { "uv": [0, 0, 2, 4], "texture": "#bone" },
+        "east":  { "uv": [2, 0, 4, 4], "texture": "#bone" },
+        "south": { "uv": [4, 0, 6, 4], "texture": "#bone" },
+        "west":  { "uv": [6, 0, 8, 4], "texture": "#bone" },
+        "up":    { "uv": [0, 4, 2, 6], "texture": "#bone" }
+      }
+    },
+    {
+      "name": "protruding_rib_2",
+      "from": [9, 3, 9],
+      "to": [11, 6, 11],
+      "rotation": { "angle": -22.5, "axis": "x", "origin": [10, 3, 10] },
+      "faces": {
+        "north": { "uv": [8, 0, 10, 3], "texture": "#bone" },
+        "east":  { "uv": [10, 0, 12, 3], "texture": "#bone" },
+        "south": { "uv": [12, 0, 14, 3], "texture": "#bone" },
+        "west":  { "uv": [14, 0, 16, 3], "texture": "#bone" },
+        "up":    { "uv": [8, 4, 10, 6], "texture": "#bone" }
+      }
+    }
+  ]
+}
